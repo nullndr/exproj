@@ -1,3 +1,3 @@
 import Config
 
-import_config "#{config_env()}.exs"
+import_config "environments/#{config_env()}.exs"
