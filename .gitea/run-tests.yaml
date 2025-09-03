@@ -1,0 +1,14 @@
+name: Run tests
+on:
+  push:
+
+jobs:
+  test-project:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository code
+        uses: actions/checkout@v4
+      - uses: erlef/setup-beam@v1
+      - run: mix deps.get
+      - run: mix test
+
