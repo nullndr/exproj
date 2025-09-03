@@ -8,6 +8,10 @@ jobs:
     steps:
       - name: Check out repository code
         uses: actions/checkout@v4
+      - name: Fix crypto module
+        run: |
+          sudo apt update
+          sudo apt install libssl1.1
       - name: Install elixir
         uses: erlef/setup-beam@v1
         with:
